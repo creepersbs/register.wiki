@@ -21,7 +21,7 @@ Follow these three main steps to get your subdomain:
 1. **[Fork & Clone Repo](fork-clone)**  
    Create your own copy of the creepers.sbs register repository.
 
-2. **[Add Your JSON File](add-JSON)**  
+2. **[Add Your JSON File](add-json)**  
    Add your subdomain information inside the `/domains` folder.
 
 3. **[Make a Pull Request](pull-request)**  
