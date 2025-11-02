@@ -1,4 +1,6 @@
-# creepers.sbs Wiki [![img](https://custom-icon-badges.demolab.com/badge/powered_by-CreeperHUB-white.svg?logo=creeperhub&logoColor=white)](https://creeperhub.net)
+# creepers.sbs Wiki <img width="40" height="40" alt="CreeperHUB logo" src="https://creeperhub.net/logo.png" />
+
+
 
 - [Home](Home)
 - Getting Started
