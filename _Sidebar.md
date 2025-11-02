@@ -7,7 +7,7 @@
   - [Fork & Clone Repo](fork-clone)
   - [Add Your JSON File](add-json)
   - [Make a Pull Request](pull-request)
-- [JSON Template Guide](JSON-template)
+- [JSON Template Guide](json-template)
 - [Advanced Features](advanced-features)
 - [Tutorials](tutorials)
   - [Minecraft Server](tutorials/minecraft)
