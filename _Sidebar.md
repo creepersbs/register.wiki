@@ -1,4 +1,4 @@
-# creepers.sbs Wiki | <img width="20" height="20" alt="CreeperHUB logo" src="https://creeperhub.net/logo.png" />
+# creepers.sbs Wiki | <img width="20" height="20" alt="CreeperHUB logo" src="https://avatars.githubusercontent.com/u/167649369?u=1b079523d851415d0f293c00681b182dfe1284a8&v=4" />
 
 
 
