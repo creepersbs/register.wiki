@@ -21,5 +21,5 @@
   - [Netlify](tutorials/netlify)
   - [Bluesky](tutorials/bluesky)
   - [Mastodon](tutorials/mastodon)
-  - [Multiple Domains](tutorials/multiple-domains)
+- [Multiple Domains](tutorials/multiple-domains)
 - [FAQ](FAQ)
